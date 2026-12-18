@@ -1,0 +1,218 @@
+/* General website appearance */
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f0f4f8;
+    color: #263238;
+    margin: 0;
+    line-height: 1.6;
+}
+
+/* Website header */
+
+header {
+    background-color: #17365d;
+    color: white;
+    text-align: center;
+    padding: 35px 20px;
+}
+
+header h1 {
+    font-size: 36px;
+    margin: 0;
+}
+
+header p {
+    font-size: 18px;
+    margin: 8px 0 0;
+}
+
+/* Main content */
+
+main {
+    max-width: 1000px;
+    margin: 30px auto;
+    padding: 0 20px;
+}
+
+/* Progress dashboard */
+
+.dashboard {
+    background-color: white;
+    padding: 25px;
+    border-radius: 12px;
+    margin-bottom: 25px;
+    box-shadow: 0 3px 10px #00000010;
+}
+
+h2 {
+    color: #17365d;
+    margin-top: 0;
+}
+
+/* Statistics cards */
+
+.statistics {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 15px;
+    margin-bottom: 25px;
+}
+
+.stat {
+    background-color: #eaf0f7;
+    text-align: center;
+    padding: 20px;
+    border-radius: 8px;
+}
+
+.stat h3 {
+    font-size: 16px;
+    margin: 0 0 10px;
+}
+
+.stat span {
+    font-size: 32px;
+    font-weight: bold;
+    color: #17365d;
+}
+
+#completed-tasks {
+    color: #218838;
+}
+
+#remaining-tasks {
+    color: #b45309;
+}
+
+/* Progress bar */
+
+#progress-text {
+    font-weight: bold;
+    text-align: center;
+    color: #218838;
+}
+
+.progress-container {
+    background-color: #e0e5eb;
+    height: 22px;
+    border-radius: 20px;
+    overflow: hidden;
+}
+
+#progress-bar {
+    width: 0%;
+    height: 100%;
+    background-color: #28a745;
+    border-radius: 20px;
+    transition: width 0.3s ease;
+}
+
+/* Career categories */
+
+.category {
+    background-color: white;
+    padding: 25px;
+    margin-bottom: 25px;
+    border-radius: 12px;
+    border-left: 5px solid #17365d;
+    box-shadow: 0 3px 10px #00000010;
+}
+
+/* Checklist tasks */
+
+.task {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    padding: 14px;
+    margin-bottom: 8px;
+    background-color: #f7f9fc;
+    border-radius: 6px;
+    font-size: 17px;
+    cursor: pointer;
+    transition: background-color 0.2s;
+}
+
+.task:hover {
+    background-color: #e8eff7;
+}
+
+/* Clickable checkboxes */
+
+.task input[type="checkbox"] {
+    width: 21px;
+    height: 21px;
+    flex-shrink: 0;
+    accent-color: #28a745;
+    cursor: pointer;
+}
+
+/* Completed tasks */
+
+.task.completed {
+    background-color: #e6f4ea;
+    color: #24733b;
+    text-decoration: line-through;
+}
+
+/* Reset button */
+
+#reset-button {
+    background-color: #b83232;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    padding: 12px 25px;
+    font-size: 16px;
+    cursor: pointer;
+    display: block;
+    margin: 30px auto;
+}
+
+#reset-button:hover {
+    background-color: #922727;
+}
+
+/* Keyboard accessibility */
+
+input:focus-visible,
+button:focus-visible {
+    outline: 3px solid #3679c5;
+    outline-offset: 3px;
+}
+
+/* Footer */
+
+footer {
+    background-color: #17365d;
+    color: white;
+    text-align: center;
+    padding: 15px;
+}
+
+/* Mobile and smaller screens */
+
+@media (max-width: 600px) {
+
+    header h1 {
+        font-size: 28px;
+    }
+
+    .statistics {
+        grid-template-columns: 1fr;
+    }
+
+    .category,
+    .dashboard {
+        padding: 15px;
+    }
+
+    .task {
+        font-size: 16px;
+    }
+}
